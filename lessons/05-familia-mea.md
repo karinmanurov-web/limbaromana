@@ -14,7 +14,7 @@
 
 **Irina:** Eu am doi frați. Nu am surori.
 
-**Ana:** Părinții tăi locuiesc în Chișinău?
+**Ana:** Părinții locuiesc în Chișinău?
 
 **Irina:** Da. Mama mea și tatăl meu locuiesc în Chișinău. Dar bunicii mei locuiesc la țară.
 
@@ -229,7 +229,7 @@
 
 Теперь соедини новые слова и конструкции:
 
-- **Familia mea este mică.** — Моя семья маленькая.
+- **Am o familie.** — У меня есть семья.
 - **Am o soră și un frate.** — У меня есть сестра и брат.
 - **Părinții mei locuiesc în Chișinău.** — Мои родители живут в Кишинёве.
 - **Bunica mea locuiește în România.** — Моя бабушка живёт в Румынии.
@@ -244,11 +244,11 @@
 
 **Irina:** Nu foarte mare. Am un frate și o soră.
 
-**Ana:** Câți ani are fratele tău?
+**Ana:** Câți ani are fratele?
 
 **Irina:** Are douăzeci de ani. Sora mea are optsprezece ani.
 
-**Ana:** Părinții tăi locuiesc aici?
+**Ana:** Părinții locuiesc aici?
 
 **Irina:** Da, locuiesc în Chișinău. Bunicii mei locuiesc în România.
 
@@ -353,7 +353,7 @@
 3. Мои родители живут в Кишинёве.
 4. Моя бабушка живёт в Румынии.
 5. У нас нет детей.
-6. Моя семья большая.
+6. У меня есть семья.
 7. Моей сестре двадцать лет.
 
 ### Упражнение 10. Найди и исправь ошибки
@@ -458,7 +458,7 @@
 3. Părinții mei locuiesc în Chișinău.
 4. Bunica mea locuiește în România.
 5. Nu avem copii.
-6. Familia mea este mare.
+6. Am o familie.
 7. Sora mea are douăzeci de ani.
 
 **Упражнение 10:**
