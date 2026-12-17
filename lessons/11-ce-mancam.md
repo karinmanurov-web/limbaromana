@@ -180,7 +180,7 @@
 
 **Irina locuiește în Chișinău. Dimineața se trezește la ora șapte. La micul dejun mănâncă pâine cu brânză și bea ceai. Uneori vrea și un măr.**
 
-**La prânz mănâncă la serviciu cu o colegă. De obicei, alege supă și salată. Bea un pahar de apă. Seara gătește acasă. Îi place să pregătească pește cu cartofi, dar în acest text doar reține expresia: pește cu cartofi. Duminică, Irina ia prânzul cu familia.**
+**La prânz mănâncă la serviciu cu o colegă. De obicei, alege supă și salată. Bea un pahar de apă. Seara gătește acasă. Pregătește pește cu cartofi. Duminică, Irina ia prânzul cu familia.**
 
 ### Вопросы к тексту
 
@@ -301,8 +301,8 @@ mere · lapte · morcovi · pește · apă · banane · roșii · brânză · su
 1. Ce bei dimineața?
 2. Ce mănânci la micul dejun?
 3. Ce mănânci la prânz?
-4. Ce nu vrei să mănânci? (Вопрос дан для понимания; ответь простой фразой **Nu vreau…**.)
-5. Ce vrei să bei acum? (Ответь: **Vreau…**.)
+4. Ce nu mănânci? (Что ты не ешь? Ответь простой фразой **Nu mănânc…**.)
+5. Ce vrei să bei acum? (Что ты хочешь выпить сейчас? Ответь: **Vreau…**.)
 
 ### Упражнение 9. Mini-dialog
 
