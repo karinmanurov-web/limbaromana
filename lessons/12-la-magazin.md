@@ -395,7 +395,7 @@
 ## Ответы
 
 **Упражнение 1:**  
-1 unsprezece? Нет: **doisprezece**; 2 optsprezece; 3 douăzeci; 4 douăzeci și cinci; 5 treizeci și unu; 6 patruzeci și șase; 7 cincizeci; 8 șaptezeci și trei; 9 nouăzeci; 10 o sută.
+1 doisprezece; 2 optsprezece; 3 douăzeci; 4 douăzeci și cinci; 5 treizeci și unu; 6 patruzeci și șase; 7 cincizeci; 8 șaptezeci și trei; 9 nouăzeci; 10 o sută.
 
 **Упражнение 2:** 1 Câte; 2 Cât; 3 Câți; 4 Câte; 5 Câți; 6 Cât; 7 Câte; 8 Câți.
 
