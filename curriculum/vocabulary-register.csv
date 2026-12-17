@@ -7,3 +7,18 @@ RO-A1-002-005,"bună seara","greeting phrase",,,,,,,"добрый вечер","B
 RO-A1-002-006,"la revedere","farewell phrase",,,,,,,"до свидания","La revedere!",2,"3;4;6;10;18",active,"To be verified during lesson editing","Нейтральное вежливое прощание."
 RO-A1-002-007,"pa","interjection",,,,,,,"пока","Pa! Ne vedem mâine.",2,"3;4;6;10;18",active,"To be verified during lesson editing","Неформальное прощание."
 RO-A1-002-008,"mulțumesc","interjection/verb form",,,,,,,"спасибо","Mulțumesc pentru ajutor.",2,"3;4;6;10;18",active,"To be verified during lesson editing","Формула благодарности; позже добавить ответ на благодарность."
+RO-A1-001-001,apă,noun,feminine,ape,,,,вода,Beau apă.,1,2;7;11;13;18,active,To be verified during lesson editing,Вводится через изображение стакана воды.
+RO-A1-001-002,casă,noun,feminine,case,,,,дом,Casa este aici.,1,7;8;10;18,active,To be verified during lesson editing,Первое знакомство через изображение дома; пример предложения пока рецептивный.
+RO-A1-001-003,masă,noun,feminine,mese,,,,стол; стол/столешница в зависимости от контекста,Cartea este pe masă.,1,7;8;10;11;18,active,To be verified during lesson editing,Не путать с русским «масса»; значение зависит от контекста.
+RO-A1-001-004,carte,noun,feminine,cărți,,,,книга,Am o carte.,1,5;7;17;18,active,To be verified during lesson editing,Пример с am будет активен после введения a avea; пока только чтение слова.
+RO-A1-001-005,ceai,noun,neuter,ceaiuri,,,,чай,"Un ceai, vă rog.",1,11;12;13;14;18,active,To be verified during lesson editing,В уроке 1 только чтение; артикль un активно вводится позже.
+RO-A1-001-006,școală,noun,feminine,școli,,,,школа,Școala este mare.,1,4;9;17;18,active,To be verified during lesson editing,Сочетание ș и ă; пример с артиклем отложить до урока 7.
+RO-A1-001-007,țară,noun,feminine,țări,,,,страна,Moldova este o țară.,1,3;4;15;27;29;36,active,To be verified during lesson editing,Содержательно связано с темой стран; o пока не требует активного построения.
+RO-A1-001-008,gară,noun,feminine,gări,,,,железнодорожный вокзал,Gara este în oraș.,1,15;16;27;30,active,To be verified during lesson editing,Пример содержит определённый артикль и предлог; до соответствующих уроков — только рецептивно.
+RO-A1-001-009,cheie,noun,feminine,chei,,,,ключ,Am o cheie.,1,7;8;16;28;33,active,To be verified during lesson editing,Пример с неопределённым артиклем не требовать до урока 7.
+RO-A1-001-010,geam,noun,neuter,geamuri,,,,окно; стекло,Geamul este deschis.,1,7;8;10;33,active,To be verified during lesson editing,Значение зависит от контекста; пример с определённым артиклем рецептивный.
+RO-A1-001-011,mamă,noun,feminine,mame,,,,мама,Mama mea este aici.,1,5;6;23;25;35,active,To be verified during lesson editing,Повторное активное использование в уроке о семье.
+RO-A1-001-012,tată,noun,masculine,tați,,,,папа; отец,Tatăl meu este aici.,1,5;6;23;25;35,active,To be verified during lesson editing,Не путать форму словарную tată и определённую tatăl.
+RO-A1-001-013,România,proper noun,feminine,,,,,Румыния,România și Moldova.,1,3;4;27;29;36,active,To be verified during lesson editing,Название страны; в уроке 1 только чтение.
+RO-A1-001-014,Moldova,proper noun,feminine,,,,,Молдова,Moldova este aici.,1,3;4;27;29;36,active,To be verified during lesson editing,В контексте курса — Республика Молдова; не путать с историко-географическими употреблениями.
+RO-A1-001-015,Chișinău,proper noun,masculine,,,,,Кишинёв,Chișinău este capitala Republicii Moldova.,1,3;4;15;27;29;30;36,active,To be verified during lesson editing,Название города; форма рода фиксируется для дальнейших конструкций.
