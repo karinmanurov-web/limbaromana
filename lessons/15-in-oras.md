@@ -106,7 +106,7 @@
 - **la muzeu** — в музей;
 - **la gară** — на вокзал;
 - **la hotel** — в гостиницу;
-- **în centru** — в центрe / в центре города (в зависимости от глагола и контекста).
+- **în centru** — в центре города; с глаголом движения **merg în centru** — иду в центр.
 
 Сравни:
 
@@ -274,7 +274,7 @@
 
 1. Eu merge la muzeu.
 2. Noi merg la bancă.
-3. Unde mergi farmacia?
+3. Unde mergi farmacie?
 4. Farmacia este lângă de parc.
 5. Biblioteca este vizavi parc.
 6. Tu mergeți la poștă.
@@ -317,7 +317,7 @@
 
 ### B. Completează dialogul
 
-Используй: **Unde · centru · merg · lângă · muzeu · nimic**. Одно слово повторяется.
+Используй: **Unde · centru · merg · lângă**. Каждое слово используется один раз.
 
 — Bună ziua! ___ este muzeul?  
 — Este în ___.  
@@ -375,7 +375,7 @@
 **Упражнение 7:**
 1. Eu merg la muzeu.
 2. Noi mergem la bancă.
-3. Unde mergi? / Unde mergi acum? (В исходной фразе лишнее слово farmacia.)
+3. Unde mergi la farmacie?
 4. Farmacia este lângă parc.
 5. Biblioteca este vizavi de parc.
 6. Tu mergi la poștă.
@@ -394,7 +394,7 @@
 
 **Recapitulare 11–15:**
 - A: 1 merg; 2 Cât; 3 nimic; 4 mergem; 5 plac; 6 de; 7 este; 8 merge.
-- B: Unde; centru; lângă; merg. Остальные слова из списка являются отвлекающими.
+- B: Unde; centru; lângă; merg. 
 - C: 1 Duminică; 2 Cu prietenul ei; 3 Mere și brânză; 4 Un ceai; 5 Nu, nu dorește nimic; 6 În centru, vizavi de parc; 7 Acasă.
 - D–E: индивидуальные ответы.
 
