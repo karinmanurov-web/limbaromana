@@ -336,7 +336,7 @@
 — Bună ziua! ___ costă un kilogram de mere?  
 — Douăzeci de ___.  
 — Bine, ___ un kilogram, vă rog.  
-— Poftiți. Îți ___ merele?  
+— Poftiți. Vă ___ merele?  
 — Da, îmi ___.
 
 **La cafenea:**  
