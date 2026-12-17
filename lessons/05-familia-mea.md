@@ -289,7 +289,7 @@
 1. Eu ___ o soră.
 2. Tu ___ frați?
 3. Ea ___ doi copii.
-4. Noi ___ o familie mare.
+4. Noi ___ doi copii.
 5. Dumneavoastră ___ copii?
 6. Ei ___ o fiică.
 
