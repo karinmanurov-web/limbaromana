@@ -42,19 +42,19 @@
 | Мужской род | Женский род | Перевод |
 |---|---|---|
 | **profesor** | **profesoară** | преподаватель, учитель |
-| **doctor** | **doctora** | врач |
+| **doctor** | **doctoriță** | врач |
 | **student** | **studentă** | студент |
 | **elev** | **elevă** | школьник, ученик |
 | **inginer** | **ingineră** | инженер |
 | **vânzător** | **vânzătoare** | продавец |
-| **șofer** | **șoferă** | водитель |
+| **șofer** | **șoferiță** | водитель |
 | **bucătar** | **bucătăreasă** | повар |
 
 В повседневной речи можно назвать профессию с помощью **Sunt…**:
 
 - **Sunt profesoară.** — Я учительница.
 - **El este inginer.** — Он инженер.
-- **Ea este doctor.** — Она врач.
+- **Ea este doctoriță.** — Она врач.
 - **Sunt student.** — Я студент.
 
 После **a fi** название профессии в такой модели обычно употребляется без неопределённого артикля: **Sunt profesoară**, а не *Sunt o profesoară* в нейтральном сообщении о профессии. Форма с артиклем возможна в других контекстах, но пока запоминай базовую модель.
@@ -64,7 +64,7 @@
 Чтобы назвать профессию после глагола **a lucra**, используй **ca**:
 
 - **Lucrez ca profesor.** — Я работаю преподавателем.
-- **Ea lucrează ca doctor.** — Она работает врачом.
+- **Ea lucrează ca doctoriță.** — Она работает врачом.
 - **El lucrează ca șofer.** — Он работает водителем.
 
 Сравни:
@@ -238,7 +238,7 @@
 
 **Elena locuiește în Chișinău. Lucrează într-o companie și studiază limba română. De luni până vineri, lucrează de la ora nouă până la ora cinci. La prânz are o pauză. Uneori merge la o cafenea cu o colegă.**
 
-**Seara, Elena învață română. Trebuie să citească un text și să scrie câteva propoziții. Mâine are un curs la ora șapte. Nu trebuie să lucreze mâine seara, așa că poate să se odihnească.**
+**Seara, Elena învață română. Trebuie să citească un text și să învețe câteva cuvinte. Mâine are un curs la ora șapte. Nu trebuie să lucreze mâine seara.**
 
 В последнем предложении встретились **poate să se odihnească** — «может отдохнуть». Пока воспринимай это как готовую фразу; подробно **pot să** разберём в следующем уроке.
 
@@ -286,7 +286,7 @@
 ### Упражнение 4. Вставь ca, la, în или de
 
 1. Lucrez ___ profesor.
-2. Lucrez ___ o companie.
+2. Lucrez ___ companie.
 3. Lucrez ___ acasă.
 4. Studiez ___ universitate.
 5. Lucrează ___ un spital.
@@ -329,7 +329,7 @@
 3. Lucrez ca o profesor.
 4. Noi studiez la universitate.
 5. Tu trebuie să învață.
-6. Sunt o studentă. (В нейтральном сообщении о своей профессии / статусе.)
+6. Sunt studentă o. (Нарушен порядок слов.)
 
 ### Упражнение 9. Переведи на румынский
 
@@ -403,7 +403,7 @@
 
 **Упражнение 3:** 1 lucrez; 2 lucrezi; 3 lucrează; 4 lucrăm; 5 lucrează.
 
-**Упражнение 4:** 1 ca; 2 într-o (из предложенных слов: în); 3 de; 4 la; 5 la; 6 — (без предлога: Ea este studentă). В задании 2 для пункта 2 правильная полная форма — **într-o companie**.
+**Упражнение 4:** 1 ca; 2 într-o; 3 de; 4 la; 5 la; 6 — (без предлога: Ea este studentă).
 
 **Упражнение 5:** 1 lucrez; 2 înveți; 3 studieze; 4 mergem; 5 citiți; 6 lucreze.
 
@@ -456,7 +456,7 @@
 ## Редакторская заметка
 
 Перед финальной вёрсткой:
-- проверить варианты названий профессий и их женских форм, особенно **doctora**, **ingineră**, **bucătăreasă**, по современным нормативным словарям и употреблению в Республике Молдова;
+- проверить варианты названий профессий и их женских форм по современным нормативным словарям и употреблению в Республике Молдова;
 - сверить оттенки **a studia**, **a învăța**, **a lucra ca** и предлогов при описании места работы;
 - отдельно проверить распределение **într-un / la / de acasă** в примерах;
 - проверить все формы конъюнктива после **să** и не расширять правило за пределы урока;
