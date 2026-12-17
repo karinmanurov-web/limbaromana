@@ -362,12 +362,15 @@
 
 Используй: **Cât · lei · vreau · apă · nimic · nota**.
 
+**La piață:**  
 — Bună ziua! ___ costă un kilogram de mere?  
 — Douăzeci de ___.  
 — Bine, ___ un kilogram, vă rog.  
-— Poftiți. Mai doriți ceva?  
+— Poftiți.
+
+**La cafenea:**  
+— Mai doriți ceva?  
 — Nu, nu mai doresc ___.  
-(После еды в кафе:)  
 — ___, vă rog.
 
 ## C. Citește și răspunde
