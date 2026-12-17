@@ -162,7 +162,7 @@
 
 - **Este frig în ianuarie.** — В январе холодно. (Слово *frig* пока просто запомни как готовое выражение.)
 - **Ziua mea este în mai.** — Мой день рождения в мае.
-- **Călătoresc în august.** — Я путешествую в августе.
+- **Lucrez în august.** — Я путешествую в августе.
 
 ## 6. Data — дата
 
@@ -267,10 +267,10 @@
 
 ### Упражнение 4. Вставь месяц
 
-1. Prima lună a anului este ___.
+1. Anul începe în ___.
 2. După aprilie vine ___.
 3. După mai vine ___.
-4. Ultima lună a anului este ___.
+4. După noiembrie vine ___.
 5. După septembrie vine ___.
 6. Înainte de martie este ___.
 
@@ -339,7 +339,7 @@
 д. коридор  
 е. холодильник  
 ж. окно  
-з. подушка
+з. кровать
 
 ## B. Completează — вставь форму
 
@@ -354,7 +354,7 @@
 
 ## C. Citește și înțelege
 
-**Apartamentul meu este mic, dar confortabil. Are o sufragerie, un dormitor, o bucătărie și o baie. În sufragerie este o canapea, iar lângă canapea este o lampă. Bucătăria este la stânga holului.**
+**Apartamentul meu este mic, dar frumos. Are o sufragerie, un dormitor, o bucătărie și o baie. În sufragerie este o canapea, iar lângă canapea este o lampă. Bucătăria este la stânga holului.**
 
 **De luni până vineri lucrez la birou. Mă trezesc la ora șapte și beau ceai. Sâmbătă merg la magazin, iar duminică sunt acasă. Seara citesc sau mă uit la un film.**
 
@@ -426,7 +426,7 @@
 1. Astăzi este luni. (Если это начало предложения, строчная буква после *este*.)
 2. Lucrez la ora opt.
 3. Ziua mea este pe 12 iunie.
-4. Călătoresc în august.
+4. Lucrez în august.
 5. Mâine este miercuri, iar astăzi este marți.
 6. Este opt și un sfert. / Este ora opt și un sfert.
 
