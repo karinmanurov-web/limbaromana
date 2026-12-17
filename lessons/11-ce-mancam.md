@@ -24,6 +24,8 @@
 
 ### Fructe și legume
 
+- **fructe** — фрукты
+- **legume** — овощи
 - **mere**
 - **banane**
 - **portocale**
