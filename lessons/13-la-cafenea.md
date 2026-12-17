@@ -70,9 +70,7 @@
 2. Cât costă ciorba de pui?
 3. Cât costă salata de legume?
 4. Ce băuturi costă douăzeci de lei?
-5. Care este cel mai scump fel de mâncare din meniu?
-
-В последнем вопросе встречается сравнительная конструкция, которую пока не нужно воспроизводить самостоятельно. Достаточно понять общий смысл: «Какое блюдо самое дорогое в меню?»
+5. Cât costă friptura de pui cu cartofi?
 
 ## 3. Cum comandăm? — как сделать заказ?
 
