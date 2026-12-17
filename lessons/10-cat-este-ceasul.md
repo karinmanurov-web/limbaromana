@@ -279,7 +279,7 @@
 1. Lucrez ___ luni până vineri. (de / în)
 2. Citesc ___ ora opt. (la / pe)
 3. Ziua mea este ___ 12 iunie. (pe / la)
-4. Călătoresc ___ august. (în / pe)
+4. Lucrez ___ august. (în / pe)
 5. ___ weekend sunt acasă. (În / La)
 
 ### Упражнение 6. Исправь ошибки
