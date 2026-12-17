@@ -285,7 +285,7 @@
 
 ### Упражнение 2. Закончи предложения
 
-Используй: **citesc · dansez · călătoresc · ascult · fotografiez · gătesc**.
+Используй: **citesc · călătoresc · danseze · ascultăm · fotografiezi · gătesc**.
 
 1. Îmi place să ___ cărți.
 2. Vreau să ___ în weekend.
@@ -337,7 +337,7 @@
 д. să înot astăzi.  
 е. să ascult muzică.
 
-### Упражнение 7. Исправь ошибки
+### Упражнение 7. Исправь ошибки (в одном предложении ошибки нет)
 
 1. Eu vreau să a citi.
 2. Ea poate să merge la cafenea.
@@ -515,7 +515,7 @@
 
 **Упражнение 1:** 1–г; 2–д; 3–е; 4–а; 5–в; 6–б.
 
-**Упражнение 2:** 1 citesc; 2 călătoresc; 3 danseze — в исходном предложении нужно изменить формулировку: *Ea poate să danseze foarte bine*; 4 ascultăm; 5 fotografiezi; 6 gătesc.  
+**Упражнение 2:** 1 citesc; 2 călătoresc; 3 danseze; 4 ascultăm; 5 fotografiezi; 6 gătesc.
 Полные предложения: 1 Îmi place să citesc cărți. 2 Vreau să călătoresc în weekend. 3 Ea poate să danseze foarte bine. 4 Noi vrem să ascultăm muzică. 5 Tu poți să fotografiezi orașul? 6 Îmi place să gătesc acasă.
 
 **Упражнение 3:** 1 vreau; 2 vrei; 3 vrea; 4 vrem; 5 vreți; 6 vor.
