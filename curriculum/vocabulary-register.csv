@@ -1,0 +1,9 @@
+id,ro,part_of_speech,gender,plural,infinitive,pattern,governance,ru_gloss,example,introduced_in,review_in,status,source,notes
+RO-A1-002-001,"salut",interjection,,,,,, "привет", "Salut! Ce mai faci?",2,"3;4;6;10;18",active,"To be verified during lesson editing","Неформальное приветствие; не использовать как универсальную формулу для любой ситуации."
+RO-A1-002-002,"bună","greeting/adjective feminine",feminine,,,,,"здравствуйте / добрый день (формула приветствия)","Bună! Ce mai faci?",2,"3;4;6;10;18",active,"To be verified during lesson editing","Краткая формула приветствия; контекст и регистр пояснить в уроке."
+RO-A1-002-003,"bună ziua","greeting phrase",,,,,,,"добрый день / здравствуйте","Bună ziua! Mă numesc Ana.",2,"3;4;6;10;18",active,"To be verified during lesson editing","Вежливая нейтральная формула."
+RO-A1-002-004,"bună dimineața","greeting phrase",,,,,,,"доброе утро","Bună dimineața!",2,"3;4;6;10;18",active,"To be verified during lesson editing","Временная формула приветствия."
+RO-A1-002-005,"bună seara","greeting phrase",,,,,,,"добрый вечер","Bună seara!",2,"3;4;6;10;18",active,"To be verified during lesson editing","Временная формула приветствия."
+RO-A1-002-006,"la revedere","farewell phrase",,,,,,,"до свидания","La revedere!",2,"3;4;6;10;18",active,"To be verified during lesson editing","Нейтральное вежливое прощание."
+RO-A1-002-007,"pa","interjection",,,,,,,"пока","Pa! Ne vedem mâine.",2,"3;4;6;10;18",active,"To be verified during lesson editing","Неформальное прощание."
+RO-A1-002-008,"mulțumesc","interjection/verb form",,,,,,,"спасибо","Mulțumesc pentru ajutor.",2,"3;4;6;10;18",active,"To be verified during lesson editing","Формула благодарности; позже добавить ответ на благодарность."
