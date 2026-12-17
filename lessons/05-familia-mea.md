@@ -76,7 +76,7 @@
 | eu | **am** | Am o soră. |
 | tu | **ai** | Ai un frate. |
 | el / ea | **are** | Ea are doi copii. |
-| noi | **avem** | Avem o familie mare. |
+| noi | **avem** | Avem o familie. |
 | voi / dumneavoastră | **aveți** | Aveți frați? |
 | ei / ele | **au** | Ei au o fiică. |
 
@@ -240,9 +240,9 @@
 
 ## 8. Диалог: знакомство продолжается
 
-**Ana:** Ai o familie mare?
+**Ana:** Ai frați sau surori?
 
-**Irina:** Nu foarte mare. Am un frate și o soră.
+**Irina:** Da, am un frate și o soră.
 
 **Ana:** Câți ani are fratele?
 
@@ -297,7 +297,7 @@
 
 1. Am un frate.
 2. Ea are copii.
-3. Noi avem o familie mare.
+3. Noi avem doi copii.
 4. Ei au o fiică.
 
 ### Упражнение 5. Выбери правильную форму притяжательного слова
@@ -436,7 +436,7 @@
 **Упражнение 4:**
 1. Nu am un frate.
 2. Ea nu are copii.
-3. Noi nu avem o familie mare.
+3. Noi nu avem copii.
 4. Ei nu au o fiică.
 
 **Упражнение 5:** 1 meu; 2 mea; 3 mei; 4 mele; 5 mea; 6 mei.
