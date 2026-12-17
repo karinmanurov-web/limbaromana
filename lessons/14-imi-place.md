@@ -181,7 +181,7 @@
 - **Prefer cafeaua fără zahăr.** — Я предпочитаю кофе без сахара.
 - **Tu preferi merele sau portocalele?** — Ты предпочитаешь яблоки или апельсины?
 - **Noi preferăm apa plată.** — Мы предпочитаем негазированную воду.
-- **Ei preferă să…** — Эту конструкцию пока не используем: сочетание *preferă să* разберём позднее.
+- **Ei preferă ceaiul.** — Они предпочитают чай.
 
 Можно сравнить:
 - **Îmi place ceaiul.** — Мне нравится чай.
@@ -193,7 +193,7 @@
 
 Прочитай разговор двух знакомых. Обрати внимание на смену **place / plac**.
 
-— Bună, Ana! Ce îți place să mănânci?  
+— Bună, Ana! Ce mâncare îți place?  
 — Îmi place supa și îmi plac salatele. Dar ție?  
 — Mie îmi plac pastele și peștele.  
 — Îți place cafeaua?  
@@ -202,13 +202,13 @@
 — Nu, prefer ceaiul fără zahăr. Dar îmi plac prăjiturile!  
 — Și mie îmi plac prăjiturile!
 
-**Важно:** в первой реплике диалога встречается **să mănânci**. Это готовая вопросительная формула из живой речи; грамматику *să* мы подробно изучим позже. Сейчас не нужно самостоятельно строить подобные предложения. Можно заменить вопрос на уже освоенную модель: **Ce mâncare îți place?**
+В диалоге используются уже знакомые модели: **Ce mâncare îți place?**, **Îmi place supa**, **Îmi plac salatele**.
 
 ## 8. Citește: Preferințele Anei
 
-**Ana locuiește în Chișinău. Îi place să citească și îi plac filmele istorice. În fiecare săptămână merge la o cafenea cu o prietenă. Acolo preferă ceaiul cu lămâie. Nu îi place cafeaua fără lapte.**
+**Ana locuiește în Chișinău. Citește cărți și îi plac filmele istorice. În fiecare săptămână merge la o cafenea cu o prietenă. Acolo preferă ceaiul cu lămâie. Nu îi place cafeaua fără lapte.**
 
-**În weekend, Anei îi plac plimbările în parc. Îi place fotografia și face multe fotografii când călătorește. Nu îi plac băuturile foarte dulci. La micul dejun preferă pâinea cu brânză și ceaiul.**
+**În weekend, Anei îi plac plimbările în parc. Îi place fotografia și face multe fotografii în parc. Nu îi plac băuturile foarte dulci. La micul dejun preferă pâinea cu brânză și ceaiul.**
 
 ### Вопросы к тексту
 
@@ -216,8 +216,8 @@
 2. Ce filme îi plac?
 3. Ce preferă la cafenea?
 4. Ce nu îi place?
-5. Ce îi place să facă în weekend?
-6. Ce face când călătorește?
+5. Ce îi place în weekend?
+6. Ce face în parc?
 7. Ce nu îi plac Anei?
 8. Ce preferă la micul dejun?
 
@@ -330,15 +330,20 @@
 
 ## B. Completează dialogul
 
-Используй: **Cât · lei · vreau · plac · place · nimic**.
+Используй: **Cât · lei · vreau · plac · place · nimic**. Одно слово повторяется.
 
+**La piață:**  
 — Bună ziua! ___ costă un kilogram de mere?  
 — Douăzeci de ___.  
 — Bine, ___ un kilogram, vă rog.  
 — Poftiți. Vă ___ merele?  
-— Da, îmi ___.  
-— Mai doriți ceva?  
-— Nu, nu mai doresc ___.
+— Da, îmi ___.
+
+**La cafenea:**  
+— Vă ___ cafeaua?  
+— Nu, nu îmi place.  
+— Doriți ceva de băut?  
+— Nu, mulțumesc. Nu doresc ___.
 
 ## C. Citește și răspunde
 
@@ -411,7 +416,7 @@
 1. Îmi place ceaiul.
 2. Îmi plac cărțile.
 3. Îți place muzica?
-4. Ei nu îi place cafeaua. / Lui nu îi place cafeaua. / Ei nu îi place cafeaua. (если речь о ней — *ei* здесь означает «ей»).
+4. Ei nu îi place cafeaua. (Здесь *ei* означает «ей».)
 5. Preferăm apa plată.
 6. Le plac plimbările.
 7. Nu îmi plac băuturile dulci.
@@ -419,7 +424,7 @@
 
 **Recapitulare 11–14:**
 - A: 1 beau; 2 cumperi; 3 mere; 4 nimic; 5 place; 6 plac; 7 preferăm; 8 rog; 9 de; 10 plac.
-- B: Cât; lei; vreau; plac; plac; nimic. (Ответ на вопрос продавца: «Вам нравятся яблоки?» — **Vă plac merele? / Da, îmi plac.** В диалоге при необходимости замени **Vă plac merele?** на **Vă plac merele?** как естественную проверку вкуса покупателя.)
+- B: Cât; lei; vreau; plac; plac; place; nimic.
 - C: 1 Sâmbătă; 2 Un kilogram de mere, două portocale și o bucată de brânză; 3 La o cafenea; 4 Un ceai cu lămâie; 5 Cafeaua cu lapte; 6 Prăjiturile; 7 Nu; 8 Cu cardul.
 - D–E: индивидуальные ответы.
 
