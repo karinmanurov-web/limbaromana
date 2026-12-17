@@ -370,7 +370,7 @@
 
 1. Când merge Elena la piață?
 2. Câte kilograme de mere cumpără?
-3. Câți kilograme de cartofi cumpără? (Исправь вопрос, если нужно.)
+3. Câte kilograme de cartofi cumpără?
 4. Cât costă merele?
 5. Cât costă pâinea?
 6. Cum plătește Elena?
