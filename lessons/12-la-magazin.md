@@ -436,7 +436,7 @@
 **Recapitulare 11–12:**
 - A: 1 vreau; 2 cumpără; 3 Câte; 4 Câți; 5 de; 6 cumpărăm; 7 Cât; 8 vreți.
 - B: Cât; kilogram; lei; vreau; mulțumesc.
-- C: 1 Sâmbătă; 2 Un kilogram; 3 **Câte kilograme de cartofi cumpără?** (В вопросе в задании была намеренно допущена ошибка согласования: *câți kilograme*.) 4 Douăzeci de lei kilogramul; 5 Șase lei; 6 În numerar.
+- C: 1 Sâmbătă; 2 Un kilogram; 3 Două kilograme; 4 Douăzeci de lei kilogramul; 5 Șase lei; 6 În numerar.
 - D–E: индивидуальные ответы.
 
 ## Что ты теперь умеешь
