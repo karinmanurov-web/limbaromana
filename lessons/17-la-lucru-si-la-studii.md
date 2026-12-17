@@ -217,7 +217,7 @@
 **Ana:** Ce studiezi?  
 **Mihai:** Studiez ingineria. Și lucrez seara într-un magazin.  
 **Ana:** Ai mult de lucru?  
-**Mihai:** Da. Trebuie să învăț și să lucrez. Trebuie să învăț și să lucrez mult.  
+**Mihai:** Da. Trebuie să învăț și să lucrez mult.  
 **Ana:** Înțeleg. Eu trebuie să învăț pentru lecțiile de mâine.  
 **Mihai:** Spor la treabă!  
 **Ana:** Mulțumesc! Și ție!
@@ -259,16 +259,21 @@
 
 ## 8. Практика
 
-### Упражнение 1. Выбери подходящую профессию
+### Упражнение 1. Соедини профессию и место работы
 
-Используй: **profesor · doctor · inginer · vânzătoare · bucătar · șofer**.
+1. profesor
+2. doctor
+3. inginer
+4. vânzătoare
+5. bucătar
+6. șofer
 
-1. Persoana care predă la școală este ___.
-2. Persoana care lucrează într-un spital și tratează pacienți este ___.
-3. Persoana care proiectează clădiri sau sisteme poate fi ___.
-4. Persoana care vinde produse într-un magazin este ___.
-5. Persoana care pregătește mâncarea într-un restaurant este ___.
-6. Persoana care conduce autobuzul este ___.
+а. restaurant
+б. școală
+в. magazin
+г. spital
+д. companie sau fabrică
+е. autobuz
 
 ### Упражнение 2. Вставь правильную форму a studia
 
@@ -379,7 +384,7 @@
 2. Ce profesie are?
 3. Cu ce merge la serviciu?
 4. Unde este stația?
-5. La ce oră începe lucrul?
+5. De la ce oră lucrează Andrei?
 6. Ce face seara?
 7. Ce trebuie să facă?
 
@@ -401,7 +406,7 @@
 
 ## Ответы
 
-**Упражнение 1:** 1 profesor; 2 doctor; 3 inginer; 4 vânzătoare; 5 bucătar; 6 șofer.
+**Упражнение 1:** 1–б; 2–г; 3–д; 4–в; 5–а; 6–е.
 
 **Упражнение 2:** 1 studiez; 2 studiezi; 3 studiază; 4 studiem; 5 studiați; 6 studiază.
 
@@ -444,7 +449,7 @@
 
 **Recapitulare 15–17:**
 - A: 1 studiez; 2 ajung; 3 lucreze; 4 cu; 5 mergem; 6 ca; 7 Unde; 8 trebuie.
-- B: 1 Într-un hotel; 2 Recepționer; 3 Cu autobuzul; 4 Lângă parc; 5 La ora opt; 6 Studiază limba română; 7 Să citească și să învețe câteva cuvinte.
+- B: 1 Într-un hotel; 2 Recepționer; 3 Cu autobuzul; 4 Lângă parc; 5 De la ora opt; 6 Studiază limba română; 7 Să citească și să învețe câteva cuvinte.
 - C–D: индивидуальные ответы.
 
 ## Что ты теперь умеешь
