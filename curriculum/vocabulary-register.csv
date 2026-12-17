@@ -248,6 +248,5 @@ RO-A1-004-043,"Bine ați venit!",fixed expression,,,,,,Добро пожалов
 "RO-A1-009-034","film","noun","neuter","filme","","","","фильм","Mă uit la un film.","9","10;14;18","active","To be verified during lesson editing","Средний род."
 "RO-A1-009-035","muzică","noun","feminine","muzici","","","","музыка","Ascult muzică seara.","9","10;14;18","active","To be verified during lesson editing","Обычно употребляется как неисчисляемое."
 "RO-A1-009-036","acasă","adverb","","","","","","дома; домой","Sunt acasă. / Merg acasă.","9","10;14;15;17","active","To be verified during lesson editing","Различие значения задаёт глагол: состояние или движение."
-"RO-A1-009-037","a apă","noun","feminine","ape","","","","вода","Beau apă dimineața.","9","10;11;13;14","active","To be verified during lesson editing","В CSV лемма должна быть apă; исправить артикль в части речи при следующем аудите."
+"RO-A1-009-037","apă","noun","feminine","ape","","","","вода","Beau apă dimineața.","9","10;11;13;14","active","To be verified during lesson editing","В CSV лемма должна быть apă; исправить артикль в части речи при следующем аудите."
 "RO-A1-009-038","cafea","noun","feminine","cafele","","","","кофе","Beau cafea dimineața.","9","10;11;13;14","active","To be verified during lesson editing","Обычно неисчисляемое в общем значении."
-"RO-A1-009-039","serviciu","noun","neuter","servicii","","","","работа; служба","Merg la serviciu.","9","10;17;18","active","To be verified during lesson editing","Дублирующая запись не должна оставаться; объединить с RO-A1-009-028."
