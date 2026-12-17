@@ -153,7 +153,7 @@
 
 Посмотри на образец описания:
 
-**În apartamentul meu este o sufragerie mare. În sufragerie sunt o canapea, o masă și două scaune. Canapeaua este gri. Masa este lângă fereastră. Scaunele sunt noi. În dormitor sunt un pat și un dulap. Patul este mare, iar dulapul este vechi.**
+**În apartamentul meu este o sufragerie mare. În sufragerie sunt două scaune, o canapea și o masă. Canapeaua este gri. Masa este lângă fereastră. Scaunele sunt noi. În dormitor este un pat. Lângă pat este un dulap. Patul este mare, iar dulapul este vechi.**
 
 Здесь возвращаются знакомые конструкции:
 - **este / sunt** — для описания и местонахождения;
@@ -276,7 +276,7 @@
 
 1. Это маленькая комната.
 2. У меня есть квартира.
-3. В гостиной есть диван и два стула.
+3. В гостиной есть два стула и диван.
 4. Стол рядом с окном.
 5. Книга на столе.
 6. Мои родители здесь.
@@ -378,7 +378,7 @@
 **Упражнение 8:**
 1. Este o cameră mică.
 2. Am un apartament.
-3. În sufragerie este o canapea și două scaune. / În sufragerie sunt o canapea și două scaune.
+3. În sufragerie sunt două scaune și o canapea.
 4. Masa este lângă fereastră.
 5. Cartea este pe masă.
 6. Părinții mei sunt aici.
@@ -410,7 +410,7 @@
 - сверить все формы определённого артикля и множественного числа по нормативному словарю, отдельно проверить **copil → copilul; copii → copiii; băiat → băieții; dulap → dulapurile**;
 - проверить, насколько объёмное первое объяснение среднего рода и артиклей подходит для одного урока A1; при вёрстке можно вынести полную таблицу в справочную страницу;
 - проверить примеры с **în, pe, lângă, sub**, особенно употребление существительных без артикля после предлогов;
-- перепроверить согласование в предложении с перечислением предметов: **În sufragerie este o canapea și două scaune**; для учебного стандарта предпочтительно дать естественный вариант с **sunt** или переформулировать;
+- проверить согласование глагола при перечислении нескольких предметов; в основном тексте перечисление построено с множественным числом **sunt**;
 - добавить план квартиры и иллюстрацию комнаты с подписями; не вводить через изображение слова, отсутствующие в уроке;
 - записать диалог в двух темпах;
 - повторить артикли в уроках 8–12, а лексику дома — в уроках 8, 9, 15 и 18.
