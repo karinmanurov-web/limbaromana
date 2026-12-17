@@ -223,10 +223,10 @@
 
 1. Cartea este ___ masă.
 2. Patul este ___ dormitor.
-3. Geanta este ___ scaun.
+3. Cartea este ___ scaun.
 4. Canapeaua este ___ fereastră.
-5. Mașina este ___ casei. (перед домом)
-6. Grădina este ___ casei. (за домом)
+5. Casa este ___ magazinului. (перед магазином)
+6. Farmacia este ___ magazinului. (за магазином)
 
 ### Упражнение 7. Исправь ошибки
 
@@ -264,7 +264,7 @@
 
 ### Часть A. Вспомни формы глаголов
 
-Вставь **sunt · este · am · ai · are · locuiesc**.
+Вставь **sunt · este · am · ai · are · locuiește · suntem**.
 
 1. Eu ___ din Polonia.
 2. Tu ___ o soră?
@@ -276,7 +276,7 @@
 ### Часть B. Артикли и согласование
 
 1. ___ cameră este mare. (o / un)
-2. ___ scaunul este nou. (этот: acesta / aceasta)
+2. ___ este nou. (этот стул: acesta / aceasta)
 3. ___ sunt două ferestre. (acestea / aceștia)
 4. Părinții ___ sunt aici. (mei / mele)
 5. Canapeaua este ___. (gri / griă)
@@ -338,7 +338,7 @@
 1. Unde este bucătăria?
 2. Cheile sunt pe masă.
 3. Farmacia este lângă magazin.
-4. Aceasta este o cameră / un dormitor. (В зависимости от того, что именно имеется в виду.)
+4. Acesta este dormitorul.
 5. Aceste scaune sunt noi.
 6. Acest dulap este mare.
 7. Parcul este departe de gară.
@@ -346,7 +346,7 @@
 
 **Накопительное повторение:**
 
-- Часть A: 1 sunt; 2 ai; 3 locuiește; 4 are; 5 suntem; 6 sunt. (В пункте 5 используется форма **suntem**, хотя её нет в списке: задание проверяет уже знакомое спряжение.)
+- Часть A: 1 sunt; 2 ai; 3 locuiește; 4 are; 5 suntem; 6 sunt.
 - Часть B: 1 o; 2 acesta; 3 acestea; 4 mei; 5 gri; 6 un.
 - Часть C:
   1. Locuiește în Chișinău.
@@ -364,7 +364,7 @@
 - проверить формы указательных местоимений и прилагательных **acesta, aceasta, aceștia, acestea; acest, această, acești, aceste** и согласование со средним родом во множественном числе;
 - решить, стоит ли в активный материал A1 включать все четыре формы перед существительным или оставить их сначала для узнавания;
 - проверить лексику ориентации **în față, în spate, la stânga, la dreapta, aproape, departe** на естественных ситуациях;
-- в накопительном упражнении A исправить список подсказок: добавить **suntem**;
+- проверить, что список подсказок в накопительном упражнении A включает все требуемые формы;
 - добавить план квартиры и простую схему города; все подписи должны совпадать с лексическим реестром;
 - записать диалог в двух темпах;
 - повторить указательные формы и предлоги в уроках 9–12 и далее в теме города.
