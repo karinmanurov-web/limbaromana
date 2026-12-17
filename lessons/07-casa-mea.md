@@ -153,7 +153,7 @@
 
 Посмотри на образец описания:
 
-**În apartamentul meu este o sufragerie mare. În sufragerie este o canapea, o masă și două scaune. Canapeaua este gri. Masa este lângă fereastră. Scaunele sunt noi. În dormitor este un pat și un dulap. Patul este mare, iar dulapul este vechi.**
+**În apartamentul meu este o sufragerie mare. În sufragerie sunt o canapea, o masă și două scaune. Canapeaua este gri. Masa este lângă fereastră. Scaunele sunt noi. În dormitor sunt un pat și un dulap. Patul este mare, iar dulapul este vechi.**
 
 Здесь возвращаются знакомые конструкции:
 - **este / sunt** — для описания и местонахождения;
@@ -320,7 +320,7 @@
 
 ### Часть C. Прочитай текст
 
-**Bună! Mă numesc Irina. Locuiesc într-un apartament în Chișinău. Apartamentul meu este mic, dar frumos. Am o sufragerie și două dormitoare. În sufragerie este o canapea gri, o masă și patru scaune. Canapeaua este lângă fereastră. Fratele meu locuiește cu mine. El are douăzeci și patru de ani. Este înalt și calm.**
+**Bună! Mă numesc Irina. Locuiesc în Chișinău. Am un apartament. Apartamentul meu este mic, dar frumos. Am o sufragerie și două dormitoare. În sufragerie este o canapea gri, o masă și patru scaune. Canapeaua este lângă fereastră. Fratele meu locuiește cu mine. El are douăzeci și patru de ani. Este înalt și calm.**
 
 Ответь:
 
