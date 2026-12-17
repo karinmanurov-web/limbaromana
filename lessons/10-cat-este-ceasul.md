@@ -222,7 +222,7 @@
 
 ## 8. Citește: O săptămână obișnuită
 
-**Mă numesc Irina și locuiesc în Chișinău. Lucrez de luni până vineri. De obicei mă trezesc la ora șapte și beau ceai. La ora opt merg la serviciu. La prânz mănânc cu o colegă. Seara ajung acasă și citesc sau ascult muzică.**
+**Mă numesc Irina și locuiesc în Chișinău. Lucrez de luni până vineri. De obicei mă trezesc la ora șapte și beau ceai. La ora opt merg la serviciu. La prânz mănânc cu o colegă. Seara merg acasă și citesc sau ascult muzică.**
 
 **Sâmbătă nu lucrez. Dimineața merg la magazin, apoi sunt acasă. Uneori citesc o carte sau mă uit la un film. Duminică mă trezesc mai târziu. În weekend mă culc de obicei la ora unsprezece.**
 
@@ -258,10 +258,10 @@
 
 Используй: **luni · marți · miercuri · joi · vineri · sâmbătă · duminică**.
 
-1. Prima zi lucrătoare a săptămânii este ___.
+1. Săptămâna începe cu ziua de ___.
 2. După luni vine ___.
 3. După miercuri vine ___.
-4. Ultima zi lucrătoare este ___.
+4. După joi vine ___.
 5. După vineri vine ___.
 6. Ultima zi a săptămânii este ___.
 
@@ -269,7 +269,7 @@
 
 1. Prima lună a anului este ___.
 2. După aprilie vine ___.
-3. A șasea lună este ___.
+3. După mai vine ___.
 4. Ultima lună a anului este ___.
 5. După septembrie vine ___.
 6. Înainte de martie este ___.
@@ -290,7 +290,7 @@
 2. Lucrez în ora opt.
 3. Ziua mea este la 12 iunie.
 4. Călătoresc pe august.
-5. Mâine este duminică, iar astăzi este luni. (Представь, что сегодня вторник.)
+5. Mâine este duminică, iar astăzi este marți. (Представь, что сегодня вторник.)
 6. Este ora opt și jumătate. (На часах 8:15.)
 
 ### Упражнение 7. Ответь о себе
@@ -325,7 +325,7 @@
 
 1. oglindă
 2. frigider
-3. pernă
+3. pat
 4. dulap
 5. fereastră
 6. cheie
