@@ -37,6 +37,8 @@
 
 ### Profesii — профессии
 
+Глагол **a preda** означает «преподавать». В этом уроке он встречается только в форме **predă**: **Profesorul predă la școală.** — Учитель преподаёт в школе.
+
 Прочитай названия профессий и обрати внимание на пары мужского и женского рода.
 
 | Мужской род | Женский род | Перевод |
@@ -86,6 +88,8 @@
 - **examen** — экзамен;
 - **pauză** — перерыв;
 - **coleg / colegă** — коллега; однокурсник / однокурсница в учебном контексте.
+- **recepționer** — администратор на стойке регистрации, ресепшионист.
+- **inginerie** — инженерное дело, инженерия.
 
 ### A studia — изучать, учиться
 
@@ -173,7 +177,7 @@
 ### Отрицание: nu trebuie să…
 
 - **Nu trebuie să lucrez astăzi.** — Мне не нужно сегодня работать.
-- **Nu trebuie să pleci acum.** — Тебе не нужно сейчас уходить.
+- **Nu trebuie să lucrezi acum.** — Тебе не нужно сейчас уходить.
 
 Важно: **nu trebuie să** обычно означает отсутствие необходимости («не нужно»), а не строгий запрет. Для запрета существуют другие конструкции, которые изучим позже.
 
@@ -199,11 +203,11 @@
 Примеры:
 
 - **Lucrez de luni până vineri.** — Я работаю с понедельника по пятницу.
-- **Încep lucrul la ora nouă.** — Я начинаю работу в девять часов.
+- **Lucrez de la ora nouă până la ora cinci.** — Я работаю с девяти до пяти.
 - **Am pauză la prânz.** — У меня перерыв в обед.
 - **Trebuie să învăț seara.** — Мне нужно заниматься вечером.
 
-Формы **încep** («я начинаю») и **am** («у меня есть») встречаются здесь в готовых примерах. Полную модель **a începe** пока не разбираем.
+Форма **am** («у меня есть») уже знакома по ранним урокам.
 
 ## 6. Dialog: La serviciu și la universitate
 
@@ -213,8 +217,8 @@
 **Ana:** Ce studiezi?  
 **Mihai:** Studiez ingineria. Și lucrez seara într-un magazin.  
 **Ana:** Ai mult de lucru?  
-**Mihai:** Da. Trebuie să învăț și să lucrez. Uneori sunt obosit.  
-**Ana:** Înțeleg. Eu trebuie să pregătesc lecțiile pentru mâine.  
+**Mihai:** Da. Trebuie să învăț și să lucrez. Trebuie să învăț și să lucrez mult.  
+**Ana:** Înțeleg. Eu trebuie să învăț pentru lecțiile de mâine.  
 **Mihai:** Spor la treabă!  
 **Ana:** Mulțumesc! Și ție!
 
@@ -369,7 +373,7 @@
 
 ### B. Citește și răspunde
 
-**Andrei locuiește în Chișinău și lucrează într-un hotel. Este recepționer. În fiecare dimineață merge la serviciu cu autobuzul. Stația este lângă parc. Andrei începe lucrul la ora opt. La prânz are o pauză. Seara studiază limba română. Trebuie să citească și să scrie câteva propoziții.**
+**Andrei locuiește în Chișinău și lucrează într-un hotel. Este recepționer. În fiecare dimineață merge la serviciu cu autobuzul. Stația este lângă parc. Andrei lucrează de la ora opt. La prânz are o pauză. Seara studiază limba română. Trebuie să citească și să învețe câteva cuvinte.**
 
 1. Unde lucrează Andrei?
 2. Ce profesie are?
@@ -440,7 +444,7 @@
 
 **Recapitulare 15–17:**
 - A: 1 studiez; 2 ajung; 3 lucreze; 4 cu; 5 mergem; 6 ca; 7 Unde; 8 trebuie.
-- B: 1 Într-un hotel; 2 Recepționer; 3 Cu autobuzul; 4 Lângă parc; 5 La ora opt; 6 Studiază limba română; 7 Să citească și să scrie câteva propoziții.
+- B: 1 Într-un hotel; 2 Recepționer; 3 Cu autobuzul; 4 Lângă parc; 5 La ora opt; 6 Studiază limba română; 7 Să citească și să învețe câteva cuvinte.
 - C–D: индивидуальные ответы.
 
 ## Что ты теперь умеешь
