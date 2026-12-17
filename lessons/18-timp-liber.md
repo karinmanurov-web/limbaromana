@@ -247,6 +247,10 @@
 - **încărcat** — загруженный, насыщенный;
 - **clădire** — здание;
 - **stradă veche** — старая улица;
+- **destul de** — довольно;
+- **încărcat** — загруженный, насыщенный;
+- **a sta acasă** — оставаться дома;
+- **dacă plouă** — если идёт дождь;
 - **dacă plouă** — если идёт дождь;
 - **a sta acasă** — оставаться дома.
 
@@ -352,7 +356,7 @@
 2. Я хочу читать книгу.
 3. Ты можешь прийти завтра?
 4. Мы хотим пойти в центр.
-5. Она умеет петь.
+5. Она может петь.
 6. Они не хотят заниматься спортом.
 7. Я не могу плавать.
 8. Мне нравится фотографировать город.
@@ -439,12 +443,12 @@
 
 ### D. Citește și răspunde
 
-**Mă numesc Irina și locuiesc în Bălți. Familia mea este mică: am o soră și un frate. Lucrez într-un magazin, de luni până vineri. Încep ziua la ora șapte și merg la serviciu cu autobuzul. La prânz cumpăr uneori o salată și apă.**
+**Mă numesc Irina și locuiesc în Bălți. Familia mea este mică: am o soră și un frate. Lucrez într-un magazin, de luni până vineri. Mă trezesc la ora șapte și merg la serviciu cu autobuzul. La prânz cumpăr uneori o salată și apă.**
 
 **În weekend nu lucrez. Îmi place să citesc, să ascult muzică și să mă plimb în parc. Sâmbătă vreau să merg în centru cu sora mea. Putem să bem o cafea și să vizităm un muzeu. Duminică trebuie să învăț română, dar pot să mă odihnesc seara.**
 
 1. Unde locuiește Irina?
-2. Câți frați are?
+2. Câți frați și surori are?
 3. Unde lucrează?
 4. Cu ce merge la serviciu?
 5. Ce cumpără uneori la prânz?
