@@ -240,7 +240,7 @@
 
 **Seara, Elena învață română. Trebuie să citească un text și să învețe câteva cuvinte. Mâine are un curs la ora șapte. Nu trebuie să lucreze mâine seara.**
 
-В последнем предложении встретились **poate să se odihnească** — «может отдохнуть». Пока воспринимай это как готовую фразу; подробно **pot să** разберём в следующем уроке.
+
 
 ### Вопросы к тексту
 
@@ -283,7 +283,7 @@
 4. Noi ___ de luni până vineri.
 5. Mihai și Ana ___ în oraș.
 
-### Упражнение 4. Вставь ca, la, în или de
+### Упражнение 4. Вставь ca, la, într-o или de
 
 1. Lucrez ___ profesor.
 2. Lucrez ___ companie.
