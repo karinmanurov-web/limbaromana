@@ -123,6 +123,8 @@
 — Dus-întors, vă rog.  
 — Poftiți.  
 — Cât costă?  
+— Prețul este afișat aici.  
+— Mulțumesc.  
 — Poftiți biletul.  
 — Mulțumesc!
 
@@ -293,7 +295,7 @@
 
 1. (tu) ___ înainte! (Mergi / Mergeți)
 2. (вежливо) ___ la dreapta, vă rog. (Virați / Virează)
-3. (tu) ___ strada! (Traversează / Traversati)
+3. (tu) ___ strada! (Traversează / Traversați)
 4. (вежливо) ___ aici, vă rog. (Opriți / Oprește)
 5. (tu) ___ la stânga! (Virează / Virați)
 6. (вежливо) ___ înainte! (Continuați / Continuă)
@@ -305,7 +307,7 @@
 1. (tu) Traversează strada!  
 2. (вежливо) Virați la stânga!  
 3. (tu) Oprește aici!  
-4. (вежливо) Continuați înainte!  
+4. (вежливо) Continuați!  
 5. (tu) Virează la dreapta!
 
 ### Упражнение 6. Вставь слово по смыслу
@@ -330,9 +332,9 @@
 — Unde ___?  
 — La stația din centru. Apoi mergeți ___ și virați la ___.
 
-### Упражнение 8. Исправь ошибки
+### Упражнение 8. Найди и исправь ошибки
 
-В каждом предложении одна ошибка.
+В некоторых предложениях есть ошибка, а некоторые уже правильные.
 
 1. Eu ia autobuzul.
 2. Noi luați trenul.
@@ -425,7 +427,7 @@
 1. Nu traversa strada!
 2. Nu virați la stânga!
 3. Nu opri aici!
-4. Nu continuați înainte!
+4. Nu continuați!
 5. Nu vira la dreapta!
 
 **Упражнение 6:** 1 bilet; 2 peron; 3 plecare; 4 sosire; 5 întârziere; 6 directă.
